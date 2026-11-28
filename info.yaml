@@ -3,7 +3,7 @@ project:
   title:        "Customizable Exact and Approximate Multiplier with MAC"      
   author:       "Vaishnavi Patil, Afra Feroz"     
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  description:  "An 8-bit configurable exact and approximate multiplier integrated with a multiply-accumulate unit"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
